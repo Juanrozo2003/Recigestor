@@ -1,0 +1,184 @@
+/* Tipografía base */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    background-color: #F5F5F5;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Hero/Header */
+.hero {
+    position: relative;
+    background-image: url('nature-bg.jpg'); /* Usa una imagen de naturaleza suave */
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero .overlay {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0, 100, 0, 0.5);
+    z-index: 1;
+}
+
+.hero h1,
+.hero p {
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.2em;
+}
+
+/* Contenedor principal */
+.container {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Secciones */
+.intro, .clasificacion-residuos {
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Botones */
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    margin: 10px;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-primary {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.btn-secondary {
+    background-color: #81D4FA;
+    color: #003366;
+}
+
+.btn-outline {
+    border: 2px solid #4CAF50;
+    background: none;
+    color: #4CAF50;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+/* Imágenes */
+.responsive-image {
+    max-width: 100%;
+    height: auto;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+/* Redes sociales */
+footer {
+    text-align: center;
+    background-color: #2E7D32;
+    color: white;
+    padding: 20px 10px;
+}
+
+footer .socials {
+    margin: 10px 0;
+}
+
+.social-button {
+    margin: 0 10px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.social-button:hover {
+    color: #A5D6A7;
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade {
+    animation: fadeIn 1s ease-out;
+}
+.animate-fade-delayed {
+    animation: fadeIn 1s ease-out;
+    animation-delay: 0.5s;
+    animation-fill-mode: forwards;
+    opacity: 0;
+}
+
+/* Tipografía y colores */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to bottom right, #0f2027, #203a43, #2c5364);
+    color: #e0f7fa;
+}
+
+/* Botones con efecto futurista */
+.glow-on-hover {
+    transition: 0.3s ease-in-out;
+    box-shadow: 0 0 10px #00ff94, 0 0 20px #00ff94 inset;
+}
+
+.glow-on-hover:hover {
+    box-shadow: 0 0 20px #00ffaa, 0 0 30px #00ffaa inset;
+    transform: scale(1.05);
+}
+
+/* Carrusel */
+.carousel-item img {
+    height: 450px;
+    object-fit: cover;
+}
+
+.carousel-caption {
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 15px;
+    padding: 15px;
+}
+
+/* Animaciones al cargar */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css');
+
+.animate__animated {
+    animation-duration: 1.5s;
+}
+/* Estilo para todas las imágenes con clase .fit-image */
+.fit-image {
+    width: 100%;
+    height: 450px; /* o ajusta según tu diseño */
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+}

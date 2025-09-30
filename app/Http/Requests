@@ -1,0 +1,75 @@
+<?php
+
+namespace App\Http\Requests;
+
+use Illuminate\Foundation\Http\FormRequest;
+
+class StoreResiduoRequest extends FormRequest
+{
+    public function authorize()
+    {
+        return true;
+    }
+
+    public function rules()
+    {
+        return [
+            'nombre' => 'required|string|max:255',
+            'tipo' => 'required|string|max:255',
+            'cantidad' => 'required|numeric|min:1',
+            'descripcion' => 'nullable|string|max:500',
+        ];
+    }
+}
+
+class UpdateResiduoRequest extends FormRequest
+{
+    public function authorize()
+    {
+        return true;
+    }
+
+    public function rules()
+    {
+        return [
+            'nombre' => 'sometimes|required|string|max:255',
+            'tipo' => 'sometimes|required|string|max:255',
+            'cantidad' => 'sometimes|required|numeric|min:1',
+            'descripcion' => 'sometimes|nullable|string|max:500',
+        ];
+    }
+}
+
+class StoreUsuarioRequest extends FormRequest
+{
+    public function authorize()
+    {
+        return true;
+    }
+
+    public function rules()
+    {
+        return [
+            'nombre' => 'required|string|max:255',
+            'email' => 'required|string|email|max:255|unique:usuarios',
+            'password' => 'required|string|min:8|confirmed',
+        ];
+    }
+}
+
+class UpdateUsuarioRequest extends FormRequest
+{
+    public function authorize()
+    {
+        return true;
+    }
+
+    public function rules()
+    {
+        return [
+            'nombre' => 'sometimes|required|string|max:255',
+            'email' => 'sometimes|required|string|email|max:255|unique:usuarios,email,' . $this->usuario->id,
+            'password' => 'nullable|string|min:8|confirmed',
+        ];
+    }
+}
