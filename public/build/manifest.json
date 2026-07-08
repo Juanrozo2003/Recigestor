@@ -1,0 +1,33 @@
+{
+  "_index-BOeqtr82.js": {
+    "file": "assets/index-BOeqtr82.js",
+    "name": "index"
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-Cd0BWLqx.css",
+    "src": "resources/css/app.css",
+    "isEntry": true,
+    "name": "app",
+    "names": [
+      "app.css"
+    ]
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-g9c-gDrE.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true,
+    "imports": [
+      "_index-BOeqtr82.js"
+    ]
+  },
+  "resources/js/clasificacion.js": {
+    "file": "assets/clasificacion-zw0_a6GZ.js",
+    "name": "clasificacion",
+    "src": "resources/js/clasificacion.js",
+    "isEntry": true,
+    "imports": [
+      "_index-BOeqtr82.js"
+    ]
+  }
+}

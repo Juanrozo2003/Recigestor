@@ -1,0 +1,22 @@
+📝 Notas Importantes:
+Contraseñas: Los usuarios de prueba tienen la contraseña password hasheada con bcrypt
+
+Mapeo YOLO: La tabla tipos_residuo incluye el campo clase_yolo para mapear con tu modelo
+
+Índices: Se agregaron índices para optimizar las consultas más frecuentes
+
+Vistas y Procedimientos: Incluye vistas y procedimientos almacenados para reportes
+
+Configuración: Tabla configuracion_sistema para parámetros configurables
+
+
+📝 Notas Importantes:
+Contraseñas: Los usuarios de prueba tienen la contraseña password hasheada con bcrypt
+
+Mapeo YOLO: La tabla tipos_residuo incluye el campo clase_yolo para mapear con tu modelo
+
+Índices: Se agregaron índices para optimizar las consultas más frecuentes
+
+Vistas y Procedimientos: Incluye vistas y procedimientos almacenados para reportes
+
+Configuración: Tabla configuracion_sistema para parámetros configurables
